@@ -1,0 +1,10 @@
+[
+  { "id": 1, "nome": "Torno T-01", "setor": "Usinagem", "status": "operando" },
+  { "id": 2, "nome": "Fresadora F-02", "setor": "Usinagem", "status": "manutencao" },
+  { "id": 3, "nome": "Esteira E-03", "setor": "Logistica", "status": "operando" },
+  { "id": 4, "nome": "Prensa P-04", "setor": "Estamparia", "status": "manutencao" },
+  { "id": 5, "nome": "Serra S-05", "setor": "Corte", "status": "operando" },
+  { "id": 6, "nome": "Compressor C-06", "setor": "Utilidades", "status": "operando" },
+  { "id": 7, "nome": "Furadeira D-07", "setor": "Montagem", "status": "parada" },
+  { "id": 8, "nome": "Soldadora W-08", "setor": "Soldagem", "status": "parada" }
+]
