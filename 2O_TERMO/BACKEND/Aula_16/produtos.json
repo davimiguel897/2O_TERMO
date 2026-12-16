@@ -1,0 +1,26 @@
+{
+  "proximoId": 4,
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Tung",
+      "preco": 20,
+      "quantidade": 3,
+      "categoria": "Sem categoria"
+    },
+    {
+      "id": 2,
+      "nome": "Macarrao",
+      "preco": 20,
+      "quantidade": 4,
+      "categoria": "Sem categoria"
+    },
+    {
+      "id": 3,
+      "nome": "Cenoura",
+      "categoria": "Legumes",
+      "preco": 1,
+      "quantidade": 70
+    }
+  ]
+}
